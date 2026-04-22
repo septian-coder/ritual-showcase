@@ -1,0 +1,156 @@
+/* ==================== NAVBAR ==================== */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(10, 0, 20, 0.4) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  border-bottom: 1px solid rgba(168, 85, 247, 0.4) !important;
+  transition: all 0.3s ease;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 0.8rem 3rem;
+}
+
+/* ==================== LOGO ==================== */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-shadow: 0 0 10px rgba(168, 85, 247, 0.4);
+  transition: all 0.3s ease;
+}
+
+.logoImg {
+  border-radius: 50%;
+  border: 2px solid var(--accent-cyan);
+  padding: 2px;
+  background: rgba(0, 0, 0, 0.8);
+  box-shadow: 0 0 15px rgba(236, 72, 153, 0.5);
+  transition: all 0.3s ease;
+  object-fit: contain;
+}
+
+.logo:hover .logoImg {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px rgba(236, 72, 153, 0.8);
+}
+
+/* ==================== LINKS ==================== */
+.links {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%) skewX(-15deg);
+  display: flex;
+  gap: 0;
+  border-left: 1px solid rgba(168, 85, 247, 0.4);
+  border-right: 1px solid rgba(168, 85, 247, 0.4);
+  background: rgba(168, 85, 247, 0.05);
+}
+
+.link {
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.7);
+  position: relative;
+  padding: 0.7rem 2rem;
+  display: block;
+  transform: skewX(15deg);
+  letter-spacing: 2px;
+  font-size: 0.85rem;
+  transition: all 0.3s ease;
+}
+
+.link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--accent-cyan);
+  transition: width 0.3s ease;
+}
+
+.link:hover {
+  color: white;
+  background: rgba(168, 85, 247, 0.2);
+  text-shadow: 0 0 10px var(--accent-cyan);
+}
+
+.link:hover::after {
+  width: 100%;
+}
+
+/* ==================== AUTH ==================== */
+.loginBtn {
+  background: rgba(88, 101, 242, 0.15);
+  border: 1px solid rgba(168, 85, 247, 0.5);
+  color: white;
+  padding: 0.6rem 1.5rem;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+  letter-spacing: 2px;
+  font-size: 0.8rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.loginBtn:hover {
+  background: rgba(168, 85, 247, 0.4);
+  border-color: var(--accent-cyan);
+  box-shadow: 0 0 20px rgba(168, 85, 247, 0.4);
+}
+
+.userArea {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.avatar {
+  border-radius: 50%;
+  border: 2px solid var(--accent-cyan);
+  box-shadow: 0 0 10px rgba(236, 72, 153, 0.4);
+}
+
+.username {
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: white;
+  letter-spacing: 1px;
+}
+
+.logoutBtn {
+  background: rgba(255, 50, 50, 0.1);
+  border: 1px solid rgba(255, 80, 80, 0.4);
+  color: rgba(255, 150, 150, 0.9);
+  padding: 0.4rem 1rem;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
+  font-size: 0.75rem;
+}
+
+.logoutBtn:hover {
+  background: rgba(255, 50, 50, 0.3);
+  color: white;
+}

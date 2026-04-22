@@ -1,0 +1,202 @@
+.container {
+  padding: 4rem 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.profileHeader {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  padding: 3rem;
+  margin-bottom: 4rem;
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 30px), calc(100% - 30px) 100%, 0 100%);
+  border-left: 5px solid var(--accent-blue);
+}
+
+.avatarWrapper {
+  flex-shrink: 0;
+  clip-path: polygon(25% 0%, 100% 0%, 75% 100%, 0% 100%);
+  padding: 5px;
+  background: var(--accent-cyan);
+}
+
+.avatar {
+  border-radius: 0;
+  object-fit: cover;
+  clip-path: polygon(25% 0%, 100% 0%, 75% 100%, 0% 100%);
+  display: block;
+}
+
+.techDecoration {
+  font-family: var(--font-heading);
+  color: var(--accent-blue);
+  font-size: 0.9rem;
+  letter-spacing: 3px;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.userInfo {
+  flex: 1;
+}
+
+.username {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+  color: var(--text-primary);
+}
+
+.role {
+  color: var(--accent-blue);
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.stats {
+  display: flex;
+  gap: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(0, 112, 243, 0.2);
+}
+
+.stats span {
+  font-family: var(--font-sans);
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.stats strong {
+  display: block;
+  font-size: 2rem;
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.sectionTitle {
+  font-size: 2rem;
+  color: var(--accent-blue);
+  font-weight: 700;
+  margin: 0;
+}
+
+.sectionLine {
+  flex: 1;
+  height: 2px;
+  background: linear-gradient(to right, var(--accent-blue), transparent);
+}
+
+.grid {
+  columns: 3 300px;
+  column-gap: 2rem;
+  width: 100%;
+}
+
+@media (max-width: 1100px) {
+  .grid {
+    columns: 2;
+  }
+}
+
+@media (max-width: 700px) {
+  .grid {
+    columns: 1;
+  }
+}
+
+.card {
+  break-inside: avoid;
+  margin-bottom: 2rem;
+  position: relative;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+  padding: 0;
+  overflow: hidden;
+  clip-path: polygon(15px 0, 100% 0, 100% calc(100% - 15px), calc(100% - 15px) 100%, 0 100%, 0 15px);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 112, 243, 0.2);
+  border-color: var(--accent-blue);
+}
+
+.imageWrapper {
+  position: relative;
+  width: 100%;
+}
+
+.image {
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.card:hover .image {
+  transform: scale(1.05);
+}
+
+.deleteBtn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: rgba(255, 50, 50, 0.9);
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  opacity: 0;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  letter-spacing: 1px;
+  clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+}
+
+.card:hover .deleteBtn {
+  opacity: 1;
+}
+
+.deleteBtn:hover {
+  background: #ff0000;
+}
+
+.cardInfo {
+  padding: 1rem;
+  background: var(--panel-bg);
+}
+
+.cardTitle {
+  font-size: 1.2rem;
+  color: var(--text-primary);
+  margin-bottom: 0.3rem;
+  font-weight: 700;
+}
+
+.views {
+  font-size: 0.8rem;
+  color: var(--accent-cyan);
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+  .profileHeader {
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+  }
+  .stats {
+    justify-content: center;
+  }
+}

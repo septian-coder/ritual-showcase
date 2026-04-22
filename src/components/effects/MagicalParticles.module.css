@@ -1,0 +1,41 @@
+.particleContainer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none; /* Make sure it doesn't block clicks */
+  z-index: 0;
+  overflow: hidden;
+}
+
+.particle {
+  position: absolute;
+  background: var(--accent-cyan);
+  /* Make them squares instead of circles */
+  clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+  box-shadow: 0 0 15px 2px rgba(0, 210, 255, 0.4);
+  opacity: 0;
+  animation-name: floatParticle;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear; /* Linear tech movement */
+}
+
+@keyframes floatParticle {
+  0% {
+    transform: translateY(100vh) scale(0);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.8;
+    transform: translateY(80vh) scale(1);
+  }
+  80% {
+    opacity: 0.8;
+    transform: translateY(20vh) scale(1);
+  }
+  100% {
+    transform: translateY(-10vh) scale(0);
+    opacity: 0;
+  }
+}

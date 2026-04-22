@@ -1,0 +1,46 @@
+.player {
+  position: fixed;
+  bottom: 2rem;
+  left: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.8rem 1rem;
+  border-radius: 50px;
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+.btn {
+  background: none;
+  border: 1px solid var(--accent-blue);
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: var(--accent-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+  background: var(--panel-bg);
+}
+
+.btn:hover {
+  background: var(--accent-blue);
+  color: white;
+  transform: scale(1.1);
+}
+
+.volumeSlider {
+  width: 80px;
+  cursor: pointer;
+  accent-color: var(--accent-purple);
+  opacity: 0;
+  animation: fadeIn 0.3s forwards;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
